@@ -1,0 +1,10 @@
+scenario,unit,trigger,revision,local_tick,lower,upper,arrival
+normal,A,start,1,34269,0.34999,0.35001,0.86
+normal,A,end,1,84369,0.84999,0.85001,0.86
+normal,B,start,1,33666,0.34999,0.35001,0.86
+normal,B,end,1,83616,0.84999,0.85001,0.86
+boundary,A,start,1,34269,0.34999,0.35001,0.86
+boundary,A,end,1,84369,0.84999,0.85001,0.86
+boundary,B,start,1,33666,0.34950,0.35050,0.86
+boundary,B,end,1,83616,0.85380,0.85420,0.86
+boundary,B,end,2,83616,0.84999,0.85001,0.99

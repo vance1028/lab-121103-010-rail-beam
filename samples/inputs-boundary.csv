@@ -1,0 +1,4 @@
+kind,layout,x,t_start,t_end,frequency,lower,upper,qualifier
+velocity,original,0.50,0.4,0.8,5,0.00845,0.11,clipped
+limit,protected,0.36,0.2,1.2,0,0,0.095,limit
+request,second,0.55,1.02,1.83,0,0.020,0.10,limit

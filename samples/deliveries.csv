@@ -1,0 +1,11 @@
+scenario,arrival,category,unit,sequence_first,sequence_end,revision
+normal,0.86,trace,A,0,144,1
+normal,0.86,trace,B,0,144,1
+normal,0.86,summary,independent,0,1,1
+boundary,0.85,trace,A,0,10,1
+boundary,0.85,trace,B,0,70,1
+boundary,0.92,summary,independent,0,1,1
+boundary,0.96,trace,B,70,144,1
+boundary,1.10,trace,A,10,43,1
+boundary,1.10,trace,A,65,144,1
+boundary,1.10,trace,A,65,144,1

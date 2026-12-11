@@ -1,0 +1,16 @@
+scenario,arrival,event,revision,reservation,device,x,t_start,t_end
+normal,0.90,request,1,N22,portable,0.55,1.02,1.83
+normal,1.02,start,1,N22,portable,0.55,1.02,1.83
+normal,1.10,request,1,N23,portable,0.80,1.55,1.77
+normal,1.20,availability,1,N24,portable,0.80,1.86,2.05
+boundary,0.90,pause,1,B01,axis,0.36,0.82,0.82
+boundary,0.91,resume,1,B01,axis,0.36,0.82,0.82
+boundary,0.93,request,1,B22,portable,0.55,1.02,1.83
+boundary,0.98,revise,2,B22,portable,0.80,1.02,1.83
+boundary,0.981,proposal,2,B22,portable,0.80,1.02,1.83
+boundary,0.985,standard,1,S22,portable,0.80,1.01,1.31
+boundary,1.005,confirm_deadline,2,B22,portable,0.80,1.02,1.83
+boundary,1.01,revise,2,B22,portable,0.80,1.02,1.83
+boundary,1.02,start,2,B22,portable,0.80,1.02,1.83
+boundary,1.11,request,1,B23,portable,0.55,1.55,1.77
+boundary,1.12,availability,1,B24,portable,0.55,1.86,2.05
